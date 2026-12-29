@@ -119,6 +119,15 @@ class ProductCompanyFields(ModelSQL, ModelView):
                 Index(table, (table.company, Index.Equality())),
                 })
 
+    def get_rec_name(self, name):
+        if self.template:
+            return self.template.rec_name
+        return super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('template.rec_name', *clause[1:])]
+
 
 class ProductCompanyFieldsPurchase(metaclass=PoolMeta):
     __name__ = 'product.template.company_fields'
