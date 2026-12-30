@@ -73,3 +73,11 @@ msgstr "Campos de empresa de plantilla de producto"
 msgctxt "view:product.template:"
 msgid "Multicompany"
 msgstr "Multi Empresa"
+
+msgctxt "model:ir.rule.group,name:rule_group_template_companies"
+msgid "User in companies"
+msgstr "Usuario en las empresas"
+
+msgctxt "model:product.template.company_fields,string:"
+msgid "Product Template Company Fields"
+msgstr "Campos de empresa de plantilla de producto"
